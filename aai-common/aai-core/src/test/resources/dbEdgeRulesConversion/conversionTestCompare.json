@@ -1,0 +1,26 @@
+{"rules":
+[
+{
+	"from" : "foo",
+	"to" : "bar",
+	"label" : "has",
+	"direction" : "OUT",
+	"multiplicity" : "Many2Many",
+	"contains" : "false",
+	"uses-resource" : "false",
+	"delete-other-v" : "false",
+	"SVC-INFRA" : "false"
+},
+{
+	"from" : "baz",
+	"to" : "quux",
+	"label" : "treatsVeryKindly",
+	"direction" : "IN",
+	"multiplicity" : "One2One",
+	"contains" : "true",
+	"uses-resource" : "true",
+	"delete-other-v" : "true",
+	"SVC-INFRA" : "true"
+}
+]
+}

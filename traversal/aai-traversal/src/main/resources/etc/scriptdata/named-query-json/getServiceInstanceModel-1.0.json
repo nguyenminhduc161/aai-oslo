@@ -1,0 +1,93 @@
+{
+   "named-query-uuid" : "3fb4d3d3-36c1-4162-9fe9-3e2c68a9da81",
+   "named-query-name" : "getServiceInstanceModel-1.0",
+   "named-query-version" : "1.0",
+   "description" : "Named query - Get service instance model",
+   "named-query-elements" : {
+      "named-query-element" : [ {
+         "named-query-elements" : {
+            "named-query-element" : [ {
+               "named-query-elements" : {
+                  "named-query-element" : [ {
+                     "related-lookups" : {
+                        "related-lookup" : [ {
+                           "source-node-type" : "vf-module",
+                           "source-node-property" : "model-invariant-id-local",
+                           "target-node-type" : "model",
+                           "target-node-property" : "model-invariant-id",
+                           "property-collect-list" : [ "model-invariant-id", "model-type" ]
+                        }, 
+                        {
+                           "source-node-type" : "vf-module",
+                           "source-node-property" : "model-version-id-local",
+                           "target-node-type" : "model-ver",
+                           "target-node-property" : "model-version-id",
+                           "property-collect-list" : [ "model-name", "model-version-id", "model-version" ]
+                        } ]
+                     },
+                     "relationship-list" : {
+                        "relationship" : [ {
+                           "related-to" : "model",
+                           "relationship-data" : [ {
+                              "relationship-key" : "model.model-invariant-id",
+                              "relationship-value" : "ef86f9c5-2165-44f3-8fc3-96018b609ea5"
+                           } ]
+                        } ]
+                     }
+                  } ]
+               },
+               "related-lookups" : {
+                  "related-lookup" : [ {
+                     "source-node-type" : "generic-vnf",
+                     "source-node-property" : "model-invariant-id-local",
+                     "target-node-type" : "model",
+                     "target-node-property" : "model-invariant-id",
+                     "property-collect-list" : [ "model-invariant-id", "model-type" ]
+                  },
+                  {
+                     "source-node-type" : "generic-vnf",
+                     "source-node-property" : "model-version-id-local",
+                     "target-node-type" : "model-ver",
+                     "target-node-property" : "model-version-id",
+                     "property-collect-list" : [ "model-name", "model-version-id", "model-version" ]
+                  } ]
+               },
+               "relationship-list" : {
+                  "relationship" : [ {
+                     "related-to" : "model",
+                     "relationship-data" : [ {
+                        "relationship-key" : "model.model-invariant-id",
+                        "relationship-value" : "acc6edd8-a8d4-4b93-afaa-0994068be14c"
+                     } ]
+                  } ]
+               }
+            } ]
+         },
+         "related-lookups" : {
+            "related-lookup" : [ {
+               "source-node-type" : "service-instance",
+               "source-node-property" : "model-invariant-id-local",
+               "target-node-type" : "model",
+               "target-node-property" : "model-invariant-id",
+               "property-collect-list" : [ "model-invariant-id", "model-type" ]
+            },
+            {
+               "source-node-type" : "service-instance",
+               "source-node-property" : "model-invariant-id-local",
+               "target-node-type" : "model",
+               "target-node-property" : "model-invariant-id",
+               "property-collect-list" : [ "model-name", "model-version-id", "model-version" ]
+            } ]
+         },
+         "relationship-list" : {
+            "relationship" : [ {
+               "related-to" : "model",
+               "relationship-data" : [ {
+                  "relationship-key" : "model.model-invariant-id",
+                  "relationship-value" : "82194af1-3c2c-485a-8f44-420e22a9eaa4"
+               } ]
+            } ]
+         }
+      } ]
+   }
+}
